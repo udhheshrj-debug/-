@@ -1,0 +1,167 @@
+:root {
+	/* الألوان الرئيسية: أزرق، بنفسجي، أبيض */
+	--sl-color-accent: #3b82f6;
+	--sl-color-accent-high: #60a5fa;
+	--sl-color-accent-low: #2563eb;
+	--sl-color-purple: #8b5cf6;
+	--sl-color-blue: #3b82f6;
+	--sl-color-white: #ffffff;
+	--sl-color-bg: #ffffff;
+	--sl-color-bg-nav: #f0f9ff;
+	--sl-color-bg-sidebar: #eff6ff;
+
+	/* ألوان مريحة وجذابة */
+	--gradient-blue-purple: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+	--hover-blue: #2563eb;
+	--hover-purple: #7c3aed;
+}
+
+[data-theme='dark'] {
+	--sl-color-accent: #7b8fff;
+	--sl-color-accent-high: #9baeff;
+	--sl-color-accent-low: #5b6ff5;
+	--sl-color-bg: #1a1b2e;
+	--sl-color-bg-nav: #252741;
+	--sl-color-bg-sidebar: #2a2d4a;
+}
+
+.hero-section {
+	text-align: center;
+	padding: 4rem 2rem;
+	background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+	color: white;
+	border-radius: 1rem;
+	margin: 2rem 0;
+	box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+}
+
+.hero-section h1 {
+	font-size: 2.5rem;
+	margin-bottom: 1rem;
+	font-weight: 700;
+}
+
+.hero-section p {
+	font-size: 1.25rem;
+	opacity: 0.95;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.sections-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 2rem;
+	margin: 3rem 0;
+	padding: 1rem;
+}
+
+.section-card {
+	background: white;
+	border: 2px solid #e5e7eb;
+	border-radius: 1rem;
+	padding: 2rem;
+	text-align: center;
+	transition: all 0.3s ease;
+	cursor: pointer;
+	text-decoration: none;
+	display: block;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.section-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 12px 24px rgba(59, 130, 246, 0.2);
+	border-color: #3b82f6;
+}
+
+.section-card .icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+	display: block;
+}
+
+.section-card h3 {
+	color: #1f2937;
+	font-size: 1.5rem;
+	margin-bottom: 0.5rem;
+	font-weight: 600;
+}
+
+.section-card p {
+	color: #6b7280;
+	font-size: 1rem;
+	line-height: 1.6;
+}
+
+.section-card.lectures {
+	border-color: #3b82f6;
+}
+
+.section-card.lectures:hover {
+	border-color: #2563eb;
+	background: #eff6ff;
+}
+
+.section-card.ai-tools {
+	border-color: #8b5cf6;
+}
+
+.section-card.ai-tools:hover {
+	border-color: #7c3aed;
+	background: #f5f3ff;
+}
+
+.section-card.translation {
+	border-color: #10b981;
+}
+
+.section-card.translation:hover {
+	border-color: #059669;
+	background: #ecfdf5;
+}
+
+.section-card.reports {
+	border-color: #f59e0b;
+}
+
+.section-card.reports:hover {
+	border-color: #d97706;
+	background: #fffbeb;
+}
+
+.section-card.department {
+	border-color: #ef4444;
+}
+
+.section-card.department:hover {
+	border-color: #dc2626;
+	background: #fef2f2;
+}
+
+[data-theme='dark'] .section-card {
+	background: #2a2d4a;
+	border-color: #3d4165;
+	color: white;
+}
+
+[data-theme='dark'] .section-card h3 {
+	color: #e5e7eb;
+}
+
+[data-theme='dark'] .section-card p {
+	color: #9ca3af;
+}
+
+[data-theme='dark'] .section-card:hover {
+	background: #353861;
+}
+
+/* RTL Support */
+[dir='rtl'] .sections-grid {
+	direction: rtl;
+}
+
+[dir='rtl'] .hero-section {
+	direction: rtl;
+}

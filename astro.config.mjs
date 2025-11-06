@@ -6,19 +6,29 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			title: 'مساعد الطالب في الجامعة الوطنية',
+			description: 'كل ما يحتاجه الطالب لدراسة وتفوق في مكان واحد',
+			defaultLocale: 'root',
+			locales: {
+				root: {
+					label: 'العربية',
+					lang: 'ar',
+					dir: 'rtl',
+				},
+			},
+			customCss: [
+				'./src/styles/custom.css',
+			],
 			sidebar: [
 				{
-					label: 'Guides',
+					label: 'الأقسام الرئيسية',
 					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
+						{ label: 'الملازم والمحاضرات', slug: 'sections/lectures' },
+						{ label: 'أدوات الذكاء الاصطناعي', slug: 'sections/ai-tools' },
+						{ label: 'الترجمة الذكية', slug: 'sections/translation' },
+						{ label: 'إعداد التقارير والبحوث', slug: 'sections/reports' },
+						{ label: 'خدمات القسم', slug: 'sections/department' },
 					],
-				},
-				{
-					label: 'Reference',
-					autogenerate: { directory: 'reference' },
 				},
 			],
 		}),
