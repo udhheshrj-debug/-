@@ -1,40 +1,31 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Sandbox Environment Information
+description: Details about the sandbox environment used for this project.
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
+  title: 'Sandbox Environment'
+  tagline: Information about the runtime environment.
   image:
     file: ../../assets/houston.webp
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Learn More
+      link: /
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
-      icon: external
-      variant: minimal
+      variant: primary
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## Next steps
+## Environment Details
 
 <CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
+	<Card title="Operating System" icon="pencil">
+		Amazon Linux 2023 with dnf package manager and Node.js 22 runtime.
 	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
+	<Card title="Supported Languages" icon="add-document">
+		This is a Node.js/TypeScript/JavaScript project. If the project requires Python, Python 3 is available, and pip should be installed before proceeding with dependency installations.
 	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
+	<Card title="Project Constraints" icon="setting">
+		You MUST create files and write code that are appropriate for Node.js/TypeScript/JavaScript ONLY. Use the correct file extensions, syntax, libraries, and conventions specific to Node.js/TypeScript/JavaScript. DO NOT mix languages or create files in a different programming language than Node.js/TypeScript/JavaScript.
 	</Card>
 </CardGrid>
